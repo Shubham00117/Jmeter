@@ -1,0 +1,4 @@
+timeStamp,elapsed,label,responseCode,responseMessage,threadName,dataType,success,failureMessage,bytes,sentBytes,grpThreads,allThreads,URL,Latency,IdleTime,Connect
+1768312515601,735,Home,200,OK,Thread Group 1-1,text,true,,53564,130,1,1,https://www.pavanonlinetrainings.com/,668,0,326
+1768312516339,959,Udemy Courses,200,OK,Thread Group 1-1,text,true,,60763,150,1,1,https://www.pavanonlinetrainings.com/p/udemy-courses.html,943,0,0
+1768312517298,399,PlaywrightPractice,404,Not Found,Thread Group 1-1,text,false,,40661,155,1,1,https://www.pavanonlinetrainings.com/p/playwrightpractice.html,391,0,0

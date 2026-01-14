@@ -1,0 +1,11 @@
+timeStamp,elapsed,label,responseCode,responseMessage,threadName,dataType,success,failureMessage,bytes,sentBytes,grpThreads,allThreads,URL,Latency,IdleTime,Connect
+1768293024823,186,HTTP Request,200,OK,Thread Group 1-1,text,true,,18949,138,1,1,https://jmeter.apache.org/download_jmeter.cgi,173,0,23
+1768293026827,174,HTTP Request,200,OK,Thread Group 1-2,text,true,,18902,138,1,1,https://jmeter.apache.org/download_jmeter.cgi,174,0,22
+1768293028829,534,HTTP Request,200,OK,Thread Group 1-3,text,true,,18936,138,1,1,https://jmeter.apache.org/download_jmeter.cgi,534,0,29
+1768293030829,216,HTTP Request,200,OK,Thread Group 1-4,text,true,,18943,138,1,1,https://jmeter.apache.org/download_jmeter.cgi,207,0,50
+1768293032826,529,HTTP Request,200,OK,Thread Group 1-5,text,true,,18936,138,1,1,https://jmeter.apache.org/download_jmeter.cgi,529,0,25
+1768293034824,193,HTTP Request,200,OK,Thread Group 1-6,text,true,,18956,138,1,1,https://jmeter.apache.org/download_jmeter.cgi,180,0,28
+1768293036828,189,HTTP Request,200,OK,Thread Group 1-7,text,true,,18893,138,1,1,https://jmeter.apache.org/download_jmeter.cgi,189,0,24
+1768293038827,188,HTTP Request,200,OK,Thread Group 1-8,text,true,,18942,138,1,1,https://jmeter.apache.org/download_jmeter.cgi,182,0,25
+1768293040826,200,HTTP Request,200,OK,Thread Group 1-9,text,true,,18963,138,1,1,https://jmeter.apache.org/download_jmeter.cgi,187,0,31
+1768293042827,461,HTTP Request,200,OK,Thread Group 1-10,text,true,,18922,138,1,1,https://jmeter.apache.org/download_jmeter.cgi,461,0,23
